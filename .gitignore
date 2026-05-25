@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Config - contains example values only
+vps-sync/config.conf
+
+# Logs
+vps-sync/logs/
+
+# Database
+vps-sync/deploy.db

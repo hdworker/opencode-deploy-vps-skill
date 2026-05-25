@@ -1,0 +1,11 @@
+services:
+  {{ container_name }}:
+    build: .
+    container_name: {{ container_name }}
+    restart: unless-stopped
+    ports:
+      - "{{ external_port }}:{{ internal_port }}"
+    environment:
+      - GIT_SSH_COMMAND=ssh -o StrictHostKeyChecking=no
+    command: >
+      sh -c "git -C /app pull || true"
